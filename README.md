@@ -1,4 +1,4 @@
-# release.voice.rotate
+# Voice
 
 The ATC voice pack for [Rotate](https://flightrotate.com) Bridge.
 
