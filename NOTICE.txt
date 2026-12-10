@@ -1,0 +1,6 @@
+Rotate Bridge ATC voices (preview)
+
+Kokoro-82M (https://huggingface.co/hexgrad/Kokoro-82M), Apache License 2.0.
+ONNX export and voice files from onnx-community/Kokoro-82M-v1.0-ONNX (model_quantized.onnx, voices/*.bin), Apache License 2.0.
+Misaki English lexicons (https://github.com/hexgrad/misaki, misaki/data/*_gold.json, *_silver.json), Apache License 2.0 (lexicon/LICENSE-misaki.txt).
+Run on this PC with ONNX Runtime (MIT). No espeak-ng is used.
